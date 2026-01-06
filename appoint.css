@@ -1,0 +1,41 @@
+.appointment-section {
+    min-height: 100vh;
+    background: #303030;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.appointment-card {
+    background: #1f1f1f;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.appointment-card h2 {
+    color: white;
+}
+
+.form-label {
+    color: #ccc;
+}
+
+.form-control,
+.form-select {
+    background: #303030;
+    border: 1px solid #555;
+    color: white;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #303030;
+    border-color: palevioletred;
+    box-shadow: none;
+    color: white;
+}
+
+::placeholder {
+    color: #aaa;
+}

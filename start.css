@@ -1,0 +1,45 @@
+body {
+    background: #303030;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.appoint {
+    color: palevioletred;
+}
+
+.hero {
+    min-height: 100vh;
+    background: url(down6.jpg) center / cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.card-custom {
+    background: palevioletred;
+    border-radius: 10px;
+    padding: 20px;
+    height: 100%;
+}
+
+.card-custom i {
+    font-size: 40px;
+}
+
+.card-custom p {
+    color: #f1f1f1;
+    margin-bottom: 0;
+}
+
+.footer-link {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #38bdf8;
+}
+
+.bg-pink {
+    background: palevioletred;
+}

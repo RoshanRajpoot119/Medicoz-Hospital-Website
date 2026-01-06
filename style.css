@@ -1,0 +1,42 @@
+/* Contact & About Pages */
+.contact-section, .about-section {
+    min-height: 100vh;
+    background: #303030;
+    color: white;
+}
+
+.contact-card, .about-card {
+    background: #1f1f1f;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.contact-card .form-label {
+    color: #ccc;
+}
+
+.contact-card .form-control {
+    background: #303030;
+    border: 1px solid #555;
+    color: white;
+}
+
+.contact-card .form-control:focus {
+    border-color: palevioletred;
+    box-shadow: none;
+    color: white;
+}
+
+.contact-card button {
+    background-color: palevioletred;
+    border-color: palevioletred;
+}
+
+.contact-card button:hover {
+    background-color: #d36c8c;
+    border-color: #d36c8c;
+}
+
+::placeholder {
+    color: #aaa;
+}

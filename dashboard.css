@@ -1,0 +1,14 @@
+.table-hover tbody tr:hover {
+    background-color: palevioletred !important;
+    color: white;
+}
+
+.navbar a.btn-outline-light {
+    border-color: palevioletred;
+    color: palevioletred;
+}
+
+.navbar a.btn-outline-light:hover {
+    background-color: palevioletred;
+    color: white;
+}

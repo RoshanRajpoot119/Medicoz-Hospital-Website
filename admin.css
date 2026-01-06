@@ -1,0 +1,52 @@
+
+.admin-login-section {
+    min-height: 100vh;
+    background: #303030;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.login-card {
+    background: #1f1f1f;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.login-card h2 {
+    color: white;
+}
+
+.login-card .form-label {
+    color: #ccc;
+}
+
+.login-card .form-control {
+    background: #303030;
+    border: 1px solid #555;
+    color: white;
+}
+
+.login-card .form-control:focus {
+    background: #303030;
+    border-color: palevioletred;
+    box-shadow: none;
+    color: white;
+}
+
+.login-card button {
+    background-color: palevioletred;
+    border-color: palevioletred;
+}
+
+.login-card button:hover {
+    background-color: #d36c8c;
+    border-color: #d36c8c;
+}
+
+input::placeholder {
+    color: white;
+    opacity: 1;
+}
